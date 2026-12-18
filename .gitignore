@@ -2,6 +2,12 @@ data/
 *.zip
 *.csv
 *.png
+
+# Exceptions: files that must be shared (placed after the rules they override)
+!splits/*.csv
+!results/**/*.csv
+!results/**/*.png
+
 .venv/
 __pycache__/
 .ipynb_checkpoints/
